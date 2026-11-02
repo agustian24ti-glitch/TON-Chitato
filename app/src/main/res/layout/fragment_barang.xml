@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Daftar Stok Snack Chitato"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="#1F00796B"
+        android:padding="12dp"
+        android:text="1. Chitato Sapi Panggang — Stok: 50 pcs\n\n2. Chitato Ayam Bumbu — Stok: 35 pcs\n\n3. Chitato Keu Supreme — Stok: 40 pcs\n\n4. Chitato Spicy Chicken — Stok: 25 pcs"
+        android:textSize="15sp" />
+
+</LinearLayout>
