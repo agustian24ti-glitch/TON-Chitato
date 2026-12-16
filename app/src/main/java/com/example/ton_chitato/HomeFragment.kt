@@ -43,6 +43,10 @@ class HomeFragment : Fragment() {
         binding.btnCrudUlasan.setOnClickListener {
             startActivity(Intent(requireContext(), CrudUlasanActivity::class.java))
         }
+
+        binding.btnFavoriteOffline.setOnClickListener {
+            startActivity(Intent(requireContext(), FavoriteSnackActivity::class.java))
+        }
     }
 
     override fun onDestroyView() {

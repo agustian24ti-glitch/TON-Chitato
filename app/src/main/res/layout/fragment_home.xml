@@ -113,6 +113,14 @@
                     android:layout_marginTop="8dp"
                     android:backgroundTint="#00796B"
                     android:text="Kelola Ulasan Snack" />
+
+                <Button
+                    android:id="@+id/btnFavoriteOffline"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:backgroundTint="#E65100"
+                    android:text="Keranjang Favorit (Offline Room)" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 

@@ -13,6 +13,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.TONChitato">
         <activity
+            android:name=".FavoriteSnackActivity"
+            android:exported="false" />
+        <activity
             android:name=".TutorialMessageActivity"
             android:exported="false" />
         <activity
@@ -26,13 +29,12 @@
             android:exported="false" />
         <activity
             android:name=".ForgotPasswordActivity"
-            android:exported="false" /> <!-- SplashActivity sebagai Launcher Pertama -->
+            android:exported="false" />
         <activity
             android:name=".SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
@@ -48,9 +50,15 @@
         <activity
             android:name=".WebViewActivity"
             android:exported="false" />
-        <activity android:name=".RegisterActivity" android:exported="false" />
-        <activity android:name=".CrudProdukActivity" android:exported="false" />
-        <activity android:name=".CrudUlasanActivity" android:exported="false" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CrudProdukActivity"
+            android:exported="false" />
+        <activity
+            android:name=".CrudUlasanActivity"
+            android:exported="false" />
     </application>
 
 </manifest>
